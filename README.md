@@ -14,6 +14,8 @@ git clone https://github.com/RizgarOzan/match3-lab.git && cd match3-lab && dotne
 
 Needs the .NET 10 SDK. 60 core tests pass, plus 2 Unity play-mode tests.
 
+The command plays every level in `levels/` 1000 times with each bot (greedy and random) and prints the table shown under [What it does](#what-it-does). Other commands (`validate`, `show`, `sim`, `check`, `tune`) are listed under [Running it](#running-it).
+
 <p align="center">
   <img src="docs/media/bot-plays-level-2.gif" width="300" alt="The greedy bot plays level 2, Mow the Lawn: two moves set off long cascades, a rocket appears and the grass goal drops from 21 to 6">
 </p>
